@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever Yours ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Great+Vibes&display=swap');
+
+:root {
+  --gold: #f5d49a;
+  --pink: #ff8cb8;
+  --bg: #090611;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at top, #351329 0%, #110b20 48%, #05040b 100%);
+  color: #fff1e7;
+  font-family: 'Cormorant Garamond', serif;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#stars {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  width: min(900px, 92%);
+  margin: auto;
+  padding: 60px 0 90px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(55px, 10vw, 100px);
+  font-weight: 400;
+  color: #ffd5e7;
+  text-shadow: 0 0 35px #ff579d77;
+  margin: 22px 0 8px;
+}
+
+.subtitle {
+  font-size: 22px;
+  color: #d9c6d9;
+  font-style: italic;
+}
+
+.heart {
+  font-size: 75px;
+  color: #ff669e;
+  margin: 25px;
+  display: inline-block;
+  animation: pulse 1.8s infinite;
+  filter: drop-shadow(0 0 20px #ff347a);
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.13); }
+}
+
+.card {
+  background: linear-gradient(145deg,
+    #ffffff0b, #ffb3d50a);
+  border: 1px solid #f5d49a66;
+  border-radius: 22px;
+  padding: 30px;
+  margin: 25px auto;
+  max-width: 680px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 60px #0005;
+}
+
+h2 {
+  font-size: 31px;
+  font-weight: 400;
+  color: var(--gold);
+}
+
+p {
+  line-height: 1.8;
+  font-size: 19px;
+}
+
+button {
+  background: linear-gradient(120deg, #e98aaf, #f7d9a2);
+  color: #28101e;
+  border: none;
+  border-radius: 40px;
+  padding: 15px 27px;
+  margin: 10px;
+  font: 600 16px 'Cormorant Garamond', serif;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 28px #ff8cb877;
+}
+
+.hidden { display: none; }
+
+.reason {
+  padding: 13px;
+  border-bottom: 1px solid #f5d49a25;
+  font-size: 20px;
+  color: #f6dce8;
+}
+
+footer {
+  color: #b7a0b9;
+  margin-top: 45px;
+  font-style: italic;
+}
+
+#surprise {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  color: #ffb6d1;
+}
+
+#letter {
+  white-space: pre-line;
+  text-align: left;
+}
+
+.rose {
+  color: #ff8cb8;
+  font-size: 24px;
+  margin: 10px;
+}
+
+</style>
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<main>
+  <div class="eyebrow">A little universe made for you</div>
+
+  <h1>Forever Yours</h1>
+
+  <div class="subtitle">
+    For the girl who makes my world beautiful
+  </div>
+
+  <div class="heart">♥</div>
+
+  <p>
+    Out of billions of souls in this universe,<br>
+    my heart found someone extraordinary.
+  </p>
+
+  <div class="card">
+    <div class="eyebrow">Chapter One</div>
+    <h2>My Dearest Love</h2>
+    <p>
+      If my heart could speak, it would whisper your name
+      in every heartbeat. If the stars could write,
+      they would tell our story across the sky.
+    </p>
+    <button onclick="openLetter()">Open My Heart 💌</button>
+    <div id="letterBox" class="hidden">
+      <p id="letter">My beautiful girl,
+
+You are not just someone I love.
+You are someone I cherish, someone I admire,
+and someone who means more to me than words can explain.
+
+I know I make mistakes, and I am truly sorry
+for the moments when I hurt you.
+
+I cannot change yesterday, but I can learn from it.
+I want my actions to show you the love
+that my words sometimes fail to express.
+
+You deserve honesty, care, respect, and happiness.
+
+If you give me the chance, I want to keep growing,
+keep learning, and keep loving you better.
+
+You are precious to me.
+Today, tomorrow, and in all the little moments between.
+
+Forever yours. ❤️</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="eyebrow">Chapter Two</div>
+    <h2>A Thousand Reasons</h2>
+    <p>There are things about you that my heart never gets tired of.</p>
+    <button onclick="showReasons()">Discover My Reasons ✨</button>
+    <div id="reasons" class="hidden">
+      <div class="reason">Your smile makes ordinary days special.</div>
+      <div class="reason">Your happiness matters deeply to me.</div>
+      <div class="reason">Your presence makes me feel at home.</div>
+      <div class="reason">Your heart is precious to me.</div>
+      <div class="reason">You inspire me to become better.</div>
+      <div class="reason">There is no one else quite like you.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="eyebrow">Chapter Three</div>
+    <h2>My Promise to You</h2>
+    <p>
+      I promise to listen more carefully,
+      respect your feelings, be honest with you,
+      and put effort into the little things.
+    </p>
+    <p>
+      I know love is not only about beautiful promises.
+      It is about showing up, keeping your word,
+      and making the person you love feel valued.
+    </p>
+    <div class="rose">❦</div>
+  </div>
+
+  <div class="card">
+    <div class="eyebrow">One Last Little Surprise</div>
+    <h2>Something From My Heart</h2>
+    <p>There is one thing I want you to remember.</p>
+    <button onclick="revealSurprise()">Unlock Your Surprise 🎁</button>
+    <div id="surpriseBox" class="hidden">
+      <div id="surprise">You are my once in a lifetime. ❤️</div>
+      <p>
+        No website could ever measure what you mean to me.
+        I hope you feel appreciated, respected,
+        and loved for exactly who you are.
+      </p>
+      <div class="heart">♥</div>
+      <p>Made with love, especially for you.</p>
+    </div>
+  </div>
+
+  <button onclick="toggleMusic()" id="musicButton">
+    ♫ Play a Little Love
+  </button>
+
+  <footer>
+    A little corner of the universe, just for you. ∞
+  </footer>
+</main>
+
+<script>
+function openLetter() {
+  document.getElementById("letterBox").classList.toggle("hidden");
+}
+
+function showReasons() {
+  document.getElementById("reasons").classList.toggle("hidden");
+}
+
+function revealSurprise() {
+  document.getElementById("surpriseBox").classList.remove("hidden");
+  for (let i = 0; i < 30; i++) {
+    setTimeout(createHeart, i * 100);
+  }
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.textContent = ["♥", "♡", "✦"][Math.floor(Math.random()*3)];
+  heart.style.cssText = `
+    position:fixed;
+    left:${Math.random()*100}%;
+    bottom:-30px;
+    color:${Math.random() > .5 ? "#ff8cb8" : "#f5d49a"};
+    font-size:${16+Math.random()*24}px;
+    pointer-events:none;
+    z-index:10;
+    transition:transform 4s linear, opacity 4s;
+  `;
+  document.body.appendChild(heart);
+  requestAnimationFrame(() => {
+    heart.style.transform = `translateY(-${innerHeight+100}px) rotate(360deg)`;
+    heart.style.opacity = "0";
+  });
+  setTimeout(() => heart.remove(), 4200);
+}
+
+let audioContext;
+let musicTimer;
+let musicOn = false;
+
+function toggleMusic() {
+  const button = document.getElementById("musicButton");
+
+  if (musicOn) {
+    clearInterval(musicTimer);
+    musicOn = false;
+    button.textContent = "♫ Play a Little Love";
+    return;
+  }
+
+  const AudioCtx = window.AudioContext || window.webkitAudioContext;
+  if (!AudioCtx) {
+    button.textContent = "Music unavailable in this browser";
+    return;
+  }
+
+  audioContext = audioContext || new AudioCtx();
+  audioContext.resume();
+  musicOn = true;
+  button.textContent = "♫ Pause Love Notes";
+
+  const notes = [261.63, 329.63, 392, 329.63, 293.66, 349.23, 440, 349.23];
+  let index = 0;
+
+  function playNote() {
+    if (!musicOn) return;
+
+    const oscillator = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    oscillator.type = "sine";
+    oscillator.frequency.value = notes[index++ % notes.length];
+    gain.gain.setValueAtTime(0.0001, audioContext.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.08, audioContext.currentTime + .08);
+    gain.gain.exponentialRampToValueAtTime(0.0001, audioContext.currentTime + .8);
+
+    oscillator.connect(gain);
+    gain.connect(audioContext.destination);
+    oscillator.start();
+    oscillator.stop(audioContext.currentTime + .85);
+  }
+
+  playNote();
+  musicTimer = setInterval(playNote, 650);
+}
+
+// Create a subtle animated star field.
+const canvas = document.getElementById("stars");
+const ctx = canvas.getContext("2d");
+let stars = [];
+
+function resize() {
+  canvas.width = innerWidth * devicePixelRatio;
+  canvas.height = innerHeight * devicePixelRatio;
+  canvas.style.width = innerWidth + "px";
+  canvas.style.height = innerHeight + "px";
+  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+  stars = Array.from({length: 110}, () => ({
+    x: Math.random() * innerWidth,
+    y: Math.random() * innerHeight,
+    r: Math.random() * 1.5,
+    a: Math.random()
+  }));
+}
+
+function animate() {
+  ctx.clearRect(0, 0, innerWidth, innerHeight);
+  stars.forEach(s => {
+    s.a += (Math.random() - .5) * .08;
+    s.a = Math.max(.15, Math.min(1, s.a));
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(255,220,235,${s.a})`;
+    ctx.fill();
+  });
+  requestAnimationFrame(animate);
+}
+
+window.addEventListener("resize", resize);
+resize();
+animate();
+</script>
+
+</body>
+</html>
